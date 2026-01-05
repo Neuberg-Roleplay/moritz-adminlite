@@ -1,0 +1,18 @@
+Blips AN/AUS:
+/moritzadminblips
+
+Outfit togglen (nach Rang aus user_licenses):
+/moritzadminoutfit
+
+Noclip AN/AUS:
+/moritzadminnoclip
+
+Noclip-Speed setzen (1..4) oder ohne Zahl zyklisch:
+/moritzadminnoclipspeed 1
+/moritzadminnoclipspeed 2
+/moritzadminnoclipspeed 3
+/moritzadminnoclipspeed 4
+oder einfach: /moritzadminnoclipspeed
+
+Ghostmode AN/AUS:
+/moritzadminghost
